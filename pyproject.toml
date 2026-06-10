@@ -1,0 +1,9 @@
+[tool.poetry]
+name = "at3-streamlit"
+version = "0.1.0"
+description = "Group 21 Crypto Dashboard Streamlit App"
+authors = ["Group 20"]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

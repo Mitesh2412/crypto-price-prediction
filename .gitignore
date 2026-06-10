@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.joblib
+*.pkl
+data/
+.env
+.DS_Store
+poetry.lock
+wandb/
+.ipynb_checkpoints/
